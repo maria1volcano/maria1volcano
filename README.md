@@ -63,14 +63,12 @@ Currently studying computer engineering with interests in software development, 
 
 ## 🧠 Research Interests
 - **Autonomous & Multi-Agent Systems:** Exploring how AI agents can collaborate, reason, and adapt in dynamic environments.
-- **Evolutionary & Adaptive AI:** Studying how evolutionary processes can drive agents to discover diverse and robust strategies beyond fixed training objectives.
 - **AI Security:** Exploring the intersection of AI and cybersecurity, particularly adversarial adaptation, robust agents, and automated red-teaming.
-- **Open-Ended & Self-Improving AI:** Interested in systems that can continuously discover new behaviors, strategies, and capabilities rather than optimizing toward a fixed objective.
 
 ## Currently
 
 - Building AI-powered projects and hackathon MVPs.
 - Improving my full-stack development skills.
-- Exploring AI agents, offline AI systems, and product design.
+- Exploring cybersecurity through Machine Learning.
 - Looking to collaborate with ambitious builders on meaningful tech projects.
 ```
