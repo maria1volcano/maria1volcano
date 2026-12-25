@@ -34,7 +34,7 @@ Alongside my team we developed an AI-powered GPU cluster operations platform tha
 Contributed to frontend and UX development, creating an intuitive 3D monitoring dashboard and transparent decision log for cluster operators.
 
 
-### [Tap — LauzHack, EPFL](https://github.com/Thibaud-Babin/Edgrunners_hackathon)
+### [Tap — LauzHack](https://github.com/Thibaud-Babin/Edgrunners_hackathon)
 
 Co-developed an AI-powered, context-aware desktop meeting assistant that helps users stay engaged in virtual meetings without requiring constant attention.
 
