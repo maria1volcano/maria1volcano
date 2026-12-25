@@ -25,7 +25,7 @@ Beyond academics, I love hackathons, experimenting with emerging technologies, c
 - **Mathematics:** Linear algebra, probability, statistics, optimization, graph theory
 - **Product Engineering:** UI/UX, prototyping, product thinking
 
-## 🚀 Selected Projects
+## 💻 Selected Projects
 
 ### Mythos 6 — RAISE Summit Hackathon
 
@@ -45,7 +45,7 @@ A data-driven interactive mapping project developed to address regional challeng
 
 Contributed to frontend engineering and geospatial visualization using React, TypeScript, and MapLibre GL.
 
-## 🔬 Technical & Research Interests
+## 🔬🧠 Technical & Research Interests
 
 - AI security and adversarial machine learning
 - LLM security, guardrails, and security evaluation
