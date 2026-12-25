@@ -38,7 +38,9 @@ Contributed to frontend and UX development, creating an intuitive 3D monitoring 
 
 Co-developed an AI-powered, context-aware desktop meeting assistant that helps users stay engaged in virtual meetings without requiring constant attention.
 
-Tap combines real-time speech transcription, gaze tracking, and contextual AI to detect when a conversation requires the user's attention. When someone mentions the user's name while they are looking away, Tap delivers haptic feedback and provides a summary of the missed conversation, allowing them to re-engage without losing context.
+Tap combines real-time speech transcription, gaze tracking, and contextual AI to detect when a conversation requires the user's attention. 
+
+When someone mentions the user's name while they are looking away, It delivers haptic feedback and provides a summary of the missed conversation, allowing them to re-engage without losing context.
 
 
 ### [ReConnect Normandie — Datathon Normandie](https://github.com/maria1volcano/Datathon-normandie-2026)
