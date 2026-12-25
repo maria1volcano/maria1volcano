@@ -48,7 +48,8 @@ When someone mentions the user's name while they are looking away, It delivers h
 A data-driven platform designed to address regional challenges in Normandy by transforming complex datasets into accessible insights through interactive geospatial visualization.
 
 The project combines data engineering, analysis, and web development to help users better understand regional disparities and explore geographical patterns.
-Contributed to both data processing and analysis (M1) and frontend development (M3), bridging raw datasets and interactive visualizations using Python, React, TypeScript, and MapLibre GL.
+
+Contributed to both data processing and analysis and frontend development, bridging raw datasets and interactive visualizations using Python, React, TypeScript, and MapLibre GL.
 
 ## 🔬🧠 Technical & Research Interests
 
