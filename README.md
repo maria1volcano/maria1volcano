@@ -31,13 +31,11 @@ Beyond academics, I love hackathons, experimenting with emerging technologies, c
 
 An AI-powered GPU infrastructure monitoring platform designed to detect operational risks, explain incidents, and recommend mitigation actions while keeping operators in control.
 
-Contributed to frontend engineering and UX, including interactive 3D cluster visualization and transparent decision logs.
 
 ### [Tap — LauzHack, EPFL](https://github.com/Thibaud-Babin/Edgrunners_hackathon)
 
 An AI-powered desktop meeting companion designed to improve the meeting experience and help users manage information more effectively.
 
-Contributed to the user interface and product experience within a multidisciplinary hackathon team.
 
 ### [ReConnect Normandie — Datathon Normandie](https://github.com/maria1volcano/Datathon-normandie-2026)
 
