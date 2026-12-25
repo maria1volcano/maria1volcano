@@ -30,6 +30,7 @@ Beyond academics, I love hackathons, experimenting with emerging technologies, c
 ### [Mythos 6 — RAISE Summit Hackathon](https://github.com/maria1volcano/GPU-cluster-MYTHOS.git)
 
 Alongside my team we developed an AI-powered GPU cluster operations platform that detects infrastructure risks, explains incidents through voice alerts, and recommends mitigation actions in real time. 
+
 Contributed to frontend and UX development, creating an intuitive 3D monitoring dashboard and transparent decision log for cluster operators.
 
 
