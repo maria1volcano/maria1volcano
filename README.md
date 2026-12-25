@@ -1,74 +1,79 @@
 
 # Omama 
+**Computer Science Engineering Student | Cybersecurity & AI | Hackathon Enthusiast**
 
-**Engineering Student | Cybersecurity & AI**
+[GitHub](https://github.com/maria1volcano) · [LinkedIn](https://www.linkedin.com/in/omama-m-1759972b3)
 
-[GitHub](https://github.com/maria1volcano) | [LinkedIn](https://www.linkedin.com/in/omama-m-1759972b3?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
-## 👩‍💻About me
-I am a computer engineering student with a strong interest in AI, cybersecurity, and autonomous systems.
-I enjoy building and experimenting with AI-powered systems, especially multi-agent applications and autonomous agents.
+## 🌱 About Me
 
-I'm increasingly interested in understanding how intelligent systems can adapt, evolve, and develop strategies in open-ended environments.
+I'm a computer science engineering student at ENSICAEN, specializing in Cybersecurity and Electronic Payment Systems (ePCS), with a particular interest in the intersection of cybersecurity and artificial intelligence.
 
-Beyond coursework, I love hackathons, research, and turning ideas into working projects. 
+I'm interested in both securing AI systems and leveraging AI to address cybersecurity challenges, with a focus on building reliable, robust, and trustworthy technology.
 
-## 🛠️ Skills
-**Mathematics:** Linear Algebra, Probability, Statistics, Calculus, Optimization, Graph Theory
+I believe in **AI for good**: building technology that addresses meaningful problems rather than implementing AI simply for the sake of using it.
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, UI/UX Design  
-**AI/ML:** AI agents, multimodal AI, RAG concepts, prompt engineering, applied AI workflows  
-**Backend:** Python, FastAPI, REST APIs, Supabase, SQLite  
-**Tools:** Git, GitHub, Docker, Slack API, Azure Static Web Apps, Lovable, Codex  
-**Design/Product:** Product thinking, user flows, dashboards, hackathon pitching, MVP building  
+Beyond academics, I love hackathons, experimenting with emerging technologies, collaborating with curious builders, and turning ambitious ideas into functional solutions.
 
-## Experience
+## 🛠️ Technical Skills
 
-### Hackathon Builder & Product Developer  
-**2025 - Present**
+- **Programming:** Python, C, C++, Java, TypeScript
+- **Cybersecurity:** Cryptography, operating systems, computer networks, security fundamentals
+- **AI & ML:** Autonomous agents, multi-agent systems, multimodal AI, machine learning fundamentals, RAG
+- **Frontend:** React, Next.js, Tailwind CSS, MapLibre GL
+- **Backend:** FastAPI, REST APIs, SQLite, Supabase
+- **Tools:** Git, GitHub, Linux, Docker
+- **Mathematics:** Linear algebra, probability, statistics, optimization, graph theory
+- **Product Engineering:** UI/UX, prototyping, product thinking
 
-- Participated in multiple hackathons focused on AI, productivity, travel, memory assistance, and prediction platforms.
-- Focused mainly on frontend development, UI/UX, product structure, and user-facing experience.
-- Collaborated with teammates working on backend and AI systems to turn ideas into functional MVPs.
-- Built and pitched projects with startup potential, combining technical implementation with real-world use cases.
+## 🚀 Selected Projects
 
-## 💻 Projects
+### Mythos 6 — RAISE Summit Hackathon
 
-### Mythos 6 - RAISE summit hackathon
+An AI-powered GPU infrastructure monitoring platform designed to detect operational risks, explain incidents, and recommend mitigation actions while keeping operators in control.
 
-Developed an AI-powered GPU cluster operations platform that detects infrastructure risks, explains incidents through voice alerts, and recommends mitigation actions in real time. Led the frontend and UX development, creating an intuitive 3D monitoring dashboard and transparent decision log for cluster operators.
-- Real-time GPU cluster monitoring
-- AI detection of infrastructure risks
-- Voice alerts explaining incidents clearly
-- Intelligent mitigation recommendations
-- Interactive 3D cluster visualization
-- Human approval and transparent decision log
+Contributed to frontend engineering and UX, including interactive 3D cluster visualization and transparent decision logs.
 
-### World Cup 2026 Prediction Dashboard (on going)
+### [Tap — LauzHack, EPFL](https://github.com/Thibaud-Babin/Edgrunners_hackathon)
 
-A dynamic football prediction platform for the 2026 World Cup, built around evolving tournament predictions and live result updates.
+An AI-powered desktop meeting companion designed to improve the meeting experience and help users manage information more effectively.
 
-- Compares initial predictions with updated tournament realities (on going).
-- Updates predictions based on real match results and changing knockout rounds.
-- Includes World Cup-inspired UI elements such as flags, dynamic visuals, and football-themed interactions.
-- Planned features include live scores, prediction evolution, and a meme section inspired by football culture on social media.
+Contributed to the user interface and product experience within a multidisciplinary hackathon team.
+
+### [ReConnect Normandie — Datathon Normandie](https://github.com/maria1volcano/Datathon-normandie-2026)
+
+A data-driven interactive mapping project developed to address regional challenges.
+
+Contributed to frontend engineering and geospatial visualization using React, TypeScript, and MapLibre GL.
+
+## 🔬 Technical & Research Interests
+
+- AI security and adversarial machine learning
+- LLM security, guardrails, and security evaluation
+- AI-powered threat detection and cybersecurity automation
+- Secure and trustworthy AI systems
+- Autonomous and multi-agent systems
+- Human-centered AI
+
+## 🎓 Education
+
+### ENSICAEN — Engineering Degree in Computer Science
+
+2025 – Present
+
+Specialization in Cybersecurity and Electronic Payment Systems (ePCS).
 
 
-## Education
+## 📚 Currently
 
-### ENSICAEN  
-**Engineering Degree in Computer Science**  
-2025 - Present
+- Strengthening my foundations in Linux, networking, and cybersecurity.
+- Developing practical security-oriented Python projects.
+- Exploring AI security and LLM evaluation methodologies.
+- Participating in hackathons and building purposeful technology.
 
-Currently studying computer engineering with interests in software development, artificial intelligence, cybersecurity, and product-oriented engineering.
+##  Let's Connect :)
 
-## 🧠 Research Interests
-- **Autonomous & Multi-Agent Systems:** Exploring how AI agents can collaborate, reason, and adapt in dynamic environments.
-- **AI Security:** Exploring the intersection of AI and cybersecurity, particularly adversarial adaptation, robust agents, and automated red-teaming.
+I'm always interested in collaborating with people who are curious, technically ambitious, and committed to building technology that matters.
 
-## Currently
+---
 
-- Building AI-powered projects and hackathon MVPs.
-- Improving my full-stack development skills.
-- Exploring cybersecurity through Machine Learning.
-- Looking to collaborate with ambitious builders on meaningful tech projects.
-```
+*Build with curiosity. Engineer with purpose.*
