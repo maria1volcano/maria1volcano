@@ -27,7 +27,7 @@ Beyond academics, I love hackathons, experimenting with emerging technologies, c
 
 ## 💻 Selected Projects
 
-### Mythos 6 — RAISE Summit Hackathon
+### [Mythos 6 — RAISE Summit Hackathon](https://github.com/maria1volcano/GPU-cluster-MYTHOS.git)
 
 An AI-powered GPU infrastructure monitoring platform designed to detect operational risks, explain incidents, and recommend mitigation actions while keeping operators in control.
 
