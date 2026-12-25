@@ -29,19 +29,23 @@ Beyond academics, I love hackathons, experimenting with emerging technologies, c
 
 ### [Mythos 6 — RAISE Summit Hackathon](https://github.com/maria1volcano/GPU-cluster-MYTHOS.git)
 
-An AI-powered GPU infrastructure monitoring platform designed to detect operational risks, explain incidents, and recommend mitigation actions while keeping operators in control.
+Alongside my team we developed an AI-powered GPU cluster operations platform that detects infrastructure risks, explains incidents through voice alerts, and recommends mitigation actions in real time. 
+Contributed to frontend and UX development, creating an intuitive 3D monitoring dashboard and transparent decision log for cluster operators.
 
 
 ### [Tap — LauzHack, EPFL](https://github.com/Thibaud-Babin/Edgrunners_hackathon)
 
-An AI-powered desktop meeting companion designed to improve the meeting experience and help users manage information more effectively.
+Co-developed an AI-powered, context-aware desktop meeting assistant that helps users stay engaged in virtual meetings without requiring constant attention.
+
+Tap combines real-time speech transcription, gaze tracking, and contextual AI to detect when a conversation requires the user's attention. When someone mentions the user's name while they are looking away, Tap delivers haptic feedback and provides a summary of the missed conversation, allowing them to re-engage without losing context.
 
 
 ### [ReConnect Normandie — Datathon Normandie](https://github.com/maria1volcano/Datathon-normandie-2026)
 
-A data-driven interactive mapping project developed to address regional challenges.
+A data-driven platform designed to address regional challenges in Normandy by transforming complex datasets into accessible insights through interactive geospatial visualization.
 
-Contributed to both data processing and analysis and frontend development, bridging raw datasets and interactive visualizations using Python, React, TypeScript, and MapLibre GL.
+The project combines data engineering, analysis, and web development to help users better understand regional disparities and explore geographical patterns.
+Contributed to both data processing and analysis (M1) and frontend development (M3), bridging raw datasets and interactive visualizations using Python, React, TypeScript, and MapLibre GL.
 
 ## 🔬🧠 Technical & Research Interests
 
