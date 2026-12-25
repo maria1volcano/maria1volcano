@@ -43,7 +43,7 @@ Contributed to the user interface and product experience within a multidisciplin
 
 A data-driven interactive mapping project developed to address regional challenges.
 
-Contributed to frontend engineering and geospatial visualization using React, TypeScript, and MapLibre GL.
+Contributed to both data processing and analysis and frontend development, bridging raw datasets and interactive visualizations using Python, React, TypeScript, and MapLibre GL.
 
 ## 🔬🧠 Technical & Research Interests
 
