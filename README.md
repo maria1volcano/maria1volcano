@@ -4,7 +4,7 @@
 
 [GitHub](https://github.com/maria1volcano) · [LinkedIn](https://www.linkedin.com/in/omama-m-1759972b3)
 
-## 🌱 About Me
+## 👩‍💻 About Me
 
 I'm a computer science engineering student at ENSICAEN, specializing in Cybersecurity and Electronic Payment Systems (ePCS), with a particular interest in the intersection of cybersecurity and artificial intelligence.
 
